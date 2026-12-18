@@ -3,7 +3,7 @@
 #   docker build --build-arg CMD=migrate -t ghcr.io/slothnetworks/netmeta-migrate .
 #   docker build --build-arg CMD=geoip   -t ghcr.io/slothnetworks/netmeta-geoip .
 
-FROM --platform=$BUILDPLATFORM golang:1.27.4 AS build
+FROM --platform=$BUILDPLATFORM golang:1.27.5 AS build
 ARG CMD
 ARG TARGETOS
 ARG TARGETARCH
